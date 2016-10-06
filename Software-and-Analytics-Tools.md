@@ -1,0 +1,4 @@
+This is currently a very incomplete list - please suggest other tools and software relevant to materials informatics.
+
+### [Materials Knowledge System in Python (pyMKS)](http://pymks.org/en/latest/rst/README.html)
+The Materials Knowledge Systems (MKS) is a novel data science approach for solving multiscale materials science problems. It uses techniques from physics, machine learning, regression analysis, signal processing, and spatial statistics to create processing-structure-property relationships. The MKS carries the potential to bridge multiple length scales using localization and homogenization linkages, and provides a data driven framework for solving inverse material design problems.
