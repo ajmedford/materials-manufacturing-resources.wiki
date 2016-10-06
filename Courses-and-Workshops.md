@@ -1,1 +1,0 @@
-This is a list of recurring annual courses and one-time workshops.
