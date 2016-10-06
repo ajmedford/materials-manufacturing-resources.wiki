@@ -4,3 +4,7 @@ The wiki should serve as a collection of links relevant to the data-driven mater
 
 [Databases and Repositories](wiki/databases-and-repositories)
 
+[Educational and Community-building Resources](educational-and-community-building-resources)
+
+Thanks to Mark Jack and Jason Hattrick-Simpers for initial lists of resources.
+
