@@ -1,5 +1,10 @@
 Below is a list of known data repositories and aggregation services along with links. Free resources have been prioritized, but beyond that they appear in no particular order. If you know of a missing resource or see an issue or mistake please fix it or contact the maintainers.
 
+### [Material Measurement Laboratory DSpace](http://materialsdata.nist.gov/tos.html)
+Data repository to establish data storage and sharing protocols across a range of researchers.
+ * Owner: NIST
+ * Fee: No
+
 ### [Citrination](http://citrination.com/)
 Aggregation of over 3 million experimental and computational materials properties
  * Owner: Citrine Informatics
