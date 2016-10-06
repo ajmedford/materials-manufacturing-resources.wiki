@@ -6,5 +6,7 @@ The wiki should serve as a collection of links relevant to the data-driven mater
 
 [Educational and Community-building Resources](educational-and-community-building-resources)
 
+[Software and Analytics Tools](software-and-analytics-tools)
+
 Thanks to Mark Jack and Jason Hattrick-Simpers for initial lists of resources.
 
